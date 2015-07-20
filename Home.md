@@ -8,10 +8,12 @@ Welcome to the - wiki!
  6. html5 一些好玩儿的东西 
  7. 一个html5 的游戏引擎
  8. fiddler|localProxy  
+ 9. css sprite 
 
  * 工具篇  
  * 技能篇
  * 思想篇
+ * 类库篇
  * 进阶篇
 
 
