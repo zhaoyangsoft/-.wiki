@@ -11,6 +11,7 @@ Welcome to the - wiki!
 
  * 工具篇  
  * 技能篇
+ * 思想篇
  * 进阶篇
 
 
